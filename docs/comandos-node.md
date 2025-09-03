@@ -1,0 +1,6 @@
+Instalar NODE
+
+```
+npm init
+```
+
